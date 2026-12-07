@@ -1,2 +1,2 @@
 mkdocs==1.6.1
-mkdocs-print-site-plugin==2.9
+mkdocs-print-site-plugin==3.0.0
